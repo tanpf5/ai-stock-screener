@@ -1,0 +1,2 @@
+# No third-party packages.
+# Requires Python 3.11 or newer (tested on 3.12).
