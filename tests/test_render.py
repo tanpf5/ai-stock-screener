@@ -54,6 +54,10 @@ class RenderTests(unittest.TestCase):
     def test_pretty_name_softens_shouting(self):
         self.assertEqual(_pretty_name("ELI LILLY AND COMPANY"), "Eli Lilly and Company")
         self.assertEqual(_pretty_name("Booking Holdings Inc."), "Booking Holdings Inc.")
+        self.assertEqual(_pretty_name("WELLS        FARGO & COMPANY/MN"), "Wells Fargo & Company")
+        self.assertEqual(_pretty_name("QUALCOMM INC/DE"), "Qualcomm Inc")
+        self.assertEqual(_pretty_name("WALT DISNEY CO/"), "Walt Disney Co")
+        self.assertEqual(_pretty_name("HOME DEPOT,\u00a0INC."), "Home Depot, Inc.")
 
     def test_empty_universe_still_renders(self):
         page = render_html(make_payload([], "2026-12-05T00:00:00+00:00", 10))

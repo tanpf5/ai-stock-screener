@@ -14,8 +14,9 @@ from screener.edgar import (
     empty_metrics,
     entity_name,
     extract_metrics,
-    load_cik_map,
     load_company_facts,
+    load_ticker_table,
+    preferred_name,
 )
 from screener.render import make_payload, write_outputs
 from screener.score import score_universe
@@ -50,16 +51,17 @@ def _error_row(item: dict, message: str, cik: int | None = None) -> dict:
     }
 
 
-def collect(universe: list[dict], cik_map: dict[str, int], cache: Path, refresh: bool) -> list[dict]:
+def collect(universe: list[dict], tickers: dict[str, tuple[int, str]], cache: Path, refresh: bool) -> list[dict]:
     rows = []
     total = len(universe)
     for index, item in enumerate(universe, start=1):
         ticker = item["ticker"]
-        cik = cik_map.get(ticker)
-        if cik is None:
+        info = tickers.get(ticker)
+        if info is None:
             print(f"[{index:>2}/{total}] {ticker:<5} not in SEC ticker list", flush=True)
             rows.append(_error_row(item, "not in SEC ticker list"))
             continue
+        cik, title = info
         try:
             facts = load_company_facts(cik, cache, refresh)
         except Exception as exc:
@@ -73,7 +75,7 @@ def collect(universe: list[dict], cik_map: dict[str, int], cache: Path, refresh:
         rows.append(
             {
                 "ticker": ticker,
-                "name": entity_name(facts) or ticker,
+                "name": preferred_name(entity_name(facts), title) or ticker,
                 "sector": item["sector"],
                 "cik": cik,
                 "error": None,
@@ -135,12 +137,12 @@ def main(argv: list[str] | None = None) -> int:
     print(f"{len(universe)} companies. Cache: {args.cache}")
     cache = Path(args.cache)
     try:
-        cik_map = load_cik_map(cache, args.refresh)
+        tickers = load_ticker_table(cache, args.refresh)
     except Exception as exc:
         print(f"Could not download the SEC ticker list: {exc}", file=sys.stderr)
         return 1
 
-    rows = collect(universe, cik_map, cache, args.refresh)
+    rows = collect(universe, tickers, cache, args.refresh)
     ranked = score_universe(rows)
     picks = [row for row in ranked if row.get("score") is not None][: args.top]
     if args.no_summary:

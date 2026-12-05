@@ -21,12 +21,12 @@ No API key, paid feed, or price source is required to produce the ranking.
 | Piece | Weight | Definition |
 | --- | ---: | --- |
 | Revenue growth | 25% | Change from the prior fiscal year to the latest |
-| Earnings growth | 25% | Same change in operating income, or net income if operating income is missing |
+| Earnings growth | 25% | Same change in operating income, or net income if that one-year change is missing |
 | Gross margin | 15% | Gross profit divided by revenue. If gross profit is missing, revenue minus cost of revenue |
 | Free cash flow margin | 20% | Cash from operations minus capital expenditures, divided by revenue |
 | Net cash / revenue | 15% | Cash minus long-term debt, divided by revenue |
 
-Cash uses cash, equivalents, and short-term investments when that tag exists. Debt is the current portion of long-term debt plus the noncurrent portion when both are reported for the same year; otherwise it is the single long-term debt tag. Other borrowings can be missed. A later filing replaces an earlier one for the same fiscal year. Quarterly rows and periods that are not about a year long are ignored.
+Cash is cash and equivalents plus short-term investments. When a company files those as separate tags, they are added. Debt is the current portion of long-term debt plus the noncurrent portion when both are reported for the same year; otherwise it is the single long-term debt tag. If that total stops a year before the noncurrent tag, the newer noncurrent figure is used. If neither tag is filed, the long-term debt and lease-obligations total is used. Other borrowings can be missed. Capital spending is the property-and-equipment line, or the productive-assets line when that is the capex tag the company files. A figure’s year is the year its reporting period ends, so a prior-year column in the latest 10-K is kept, and a later filing replaces an earlier one for that same year. Growth is blank unless the latest year and the year before it are both present. A ratio more than a year older than revenue is dropped. Quarterly rows and periods that are not about a year long are ignored. Claim costs at an insurer are not treated as a gross margin.
 
 Each available figure is a percentile from 0 to 100. Ties share an average rank. If the company’s sector has at least four names in this list, the percentile is the average of the within-sector rank and the full-list rank. The score is the weighted sum of the percentiles that exist. Missing figures are dropped and the remaining weights are rescaled. A company needs at least three figures to receive a score. A ratio that is far outside a plausible margin is treated as missing rather than allowed to dominate the rank.
 
@@ -73,16 +73,16 @@ Top 10 from the committed run (5 December 2026). A dash means that figure was mi
 
 | Rank | Ticker | Company | Sector | Score | Rev growth | Earn growth | Gross margin | FCF margin | Net cash | FY |
 |------|--------|---------|--------|------:|-----------:|------------:|-------------:|-----------:|---------:|---:|
-| 1 | LLY | Eli Lilly and Company | Healthcare | 83.2 | +44.7% | +94.9% | 83.0% | — | -58.2% | 2025 |
-| 2 | BKNG | Booking Holdings Inc. | Consumer Discretionary | 82.1 | +13.4% | +16.8% | 82.6% | 33.8% | -5.7% | 2025 |
-| 3 | NOW | Servicenow, Inc. | Technology | 80.4 | +20.9% | +33.7% | 77.5% | 34.5% | — | 2025 |
-| 4 | META | Meta Platforms, Inc. | Communication | 80.2 | +22.2% | +20.0% | 82.0% | 22.9% | -11.4% | 2025 |
-| 5 | CRM | Salesforce, Inc. | Technology | 78.6 | +19.1% | +66.2% | 77.7% | 34.7% | -17.1% | 2025 |
-| 6 | NVDA | Nvidia Corp | Technology | 76.2 | +65.5% | +60.1% | 71.1% | 19.3% | 1.0% | 2026 |
-| 7 | SPGI | S&P Global Inc. | Financials | 76.0 | +22.7% | +61.1% | 70.2% | — | -74.0% | 2025 |
-| 8 | AVGO | Broadcom Inc. | Technology | 75.7 | +23.9% | +89.3% | 67.8% | 42.1% | -100.4% | 2025 |
-| 9 | AMD | Advanced Micro Devices Inc | Technology | 75.3 | +34.3% | +94.4% | 49.5% | 19.4% | 6.7% | 2025 |
-| 10 | ADBE | Adobe Inc. | Technology | 73.6 | +10.5% | +29.1% | 89.3% | 41.4% | 1.6% | 2025 |
+| 1 | NVDA | Nvidia Corp | Technology | 88.0 | +65.5% | +60.1% | 71.1% | 44.8% | 1.0% | 2026 |
+| 2 | META | Meta Platforms, Inc. | Communication | 84.4 | +22.2% | +20.0% | 82.0% | 22.9% | 11.4% | 2025 |
+| 3 | NOW | Servicenow, Inc. | Technology | 81.5 | +20.9% | +33.7% | 77.5% | 34.5% | — | 2025 |
+| 4 | BKNG | Booking Holdings Inc. | Consumer Discretionary | 80.3 | +13.4% | +16.8% | — | 33.8% | -5.7% | 2025 |
+| 5 | AVGO | Broadcom Inc. | Technology | 76.0 | +23.9% | +89.3% | 67.8% | 42.1% | -71.7% | 2025 |
+| 6 | AMD | Advanced Micro Devices Inc | Technology | 76.0 | +34.3% | +94.4% | 49.5% | 19.4% | 21.2% | 2025 |
+| 7 | ADBE | Adobe Inc. | Technology | 74.9 | +10.5% | +29.1% | 89.3% | 41.4% | 1.6% | 2025 |
+| 8 | LLY | Eli Lilly and Company | Healthcare | 74.6 | +44.7% | +94.9% | 83.0% | 13.8% | -51.6% | 2025 |
+| 9 | GE | General Electric Company | Industrials | 72.5 | +18.5% | +10.8% | — | 15.8% | — | 2025 |
+| 10 | MSFT | Microsoft Corp | Technology | 72.4 | +17.8% | +20.8% | 67.9% | 20.2% | 11.0% | 2026 |
 
 Regenerate the files with `python3 -m screener` after new 10-Ks are filed. The committed page is a snapshot.
 
