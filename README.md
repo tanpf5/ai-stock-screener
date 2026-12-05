@@ -106,3 +106,7 @@ v2 is a backtest. The plan is to freeze historical scores and compare them with 
 Not investment advice. This project is an educational example of reading public filings. A high score is not a recommendation to buy, and a low score is not a recommendation to sell. Do your own research.
 
 MIT license. SEC data is used under the SEC’s fair-access policy: identify your client with `SEC_USER_AGENT` and keep the request rate modest.
+
+## Author
+
+Built by Pengfei Tan, ex-Amazon Senior SDE. [LinkedIn](https://www.linkedin.com/in/pengfei-tan/)
