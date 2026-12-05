@@ -1,0 +1,2586 @@
+{
+  "generated_at": "2026-12-05T05:52:06+00:00",
+  "top_n": 10,
+  "universe_size": 73,
+  "scored": 68,
+  "source": "SEC EDGAR XBRL company facts",
+  "weights": {
+    "revenue_growth": 0.25,
+    "earnings_growth": 0.25,
+    "gross_margin": 0.15,
+    "fcf_margin": 0.2,
+    "net_cash_margin": 0.15
+  },
+  "sector_minimum": 4,
+  "stocks": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "name": "NVIDIA CORP",
+      "sector": "Technology",
+      "cik": 1045810,
+      "score": 88.0038,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 215938000000.0,
+        "revenue_growth": 0.6547,
+        "earnings_growth": 0.6008,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.7107,
+        "fcf_margin": 0.4477,
+        "net_cash_margin": 0.0099
+      },
+      "percentiles": {
+        "revenue_growth": 98.095,
+        "earnings_growth": 84.6104,
+        "gross_margin": 79.6875,
+        "fcf_margin": 98.0587,
+        "net_cash_margin": 71.7506
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 2,
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "sector": "Communication",
+      "cik": 1326801,
+      "score": 84.4237,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 200966000000.0,
+        "revenue_growth": 0.2217,
+        "earnings_growth": 0.2003,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.82,
+        "fcf_margin": 0.2294,
+        "net_cash_margin": 0.1137
+      },
+      "percentiles": {
+        "revenue_growth": 93.1079,
+        "earnings_growth": 69.649,
+        "gross_margin": 89.0625,
+        "fcf_margin": 85.4437,
+        "net_cash_margin": 88.5758
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 3,
+      "ticker": "NOW",
+      "name": "SERVICENOW, INC.",
+      "sector": "Technology",
+      "cik": 1373715,
+      "score": 81.4617,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 13278000000.0,
+        "revenue_growth": 0.2088,
+        "earnings_growth": 0.3372,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.7753,
+        "fcf_margin": 0.3446,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 84.6104,
+        "earnings_growth": 79.4307,
+        "gross_margin": 86.3839,
+        "fcf_margin": 76.3731,
+        "net_cash_margin": null
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "gross_margin": 0.1765,
+        "fcf_margin": 0.2353
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BKNG",
+      "name": "Booking Holdings Inc.",
+      "sector": "Consumer Discretionary",
+      "cik": 1075531,
+      "score": 80.2507,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 26917000000.0,
+        "revenue_growth": 0.1339,
+        "earnings_growth": 0.1681,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.3376,
+        "net_cash_margin": -0.057
+      },
+      "percentiles": {
+        "revenue_growth": 85.9209,
+        "earnings_growth": 74.2009,
+        "gross_margin": null,
+        "fcf_margin": 90.0253,
+        "net_cash_margin": 67.8506
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 5,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "cik": 1730168,
+      "score": 75.9711,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 63887000000.0,
+        "revenue_growth": 0.2387,
+        "earnings_growth": 0.8929,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.6777,
+        "fcf_margin": 0.4213,
+        "net_cash_margin": -0.717
+      },
+      "percentiles": {
+        "revenue_growth": 89.1053,
+        "earnings_growth": 92.9152,
+        "gross_margin": 67.3363,
+        "fcf_margin": 93.4186,
+        "net_cash_margin": 11.2119
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 6,
+      "ticker": "AMD",
+      "name": "ADVANCED MICRO DEVICES INC",
+      "sector": "Technology",
+      "cik": 2488,
+      "score": 75.9515,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 34639000000.0,
+        "revenue_growth": 0.3434,
+        "earnings_growth": 0.9442,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.4952,
+        "fcf_margin": 0.1944,
+        "net_cash_margin": 0.2116
+      },
+      "percentiles": {
+        "revenue_growth": 92.9152,
+        "earnings_growth": 96.7252,
+        "gross_margin": 32.8125,
+        "fcf_margin": 44.7443,
+        "net_cash_margin": 97.8044
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ADBE",
+      "name": "ADOBE INC.",
+      "sector": "Technology",
+      "cik": 796343,
+      "score": 74.8793,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 23769000000.0,
+        "revenue_growth": 0.1053,
+        "earnings_growth": 0.2915,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.8927,
+        "fcf_margin": 0.4145,
+        "net_cash_margin": 0.0162
+      },
+      "percentiles": {
+        "revenue_growth": 52.4615,
+        "earnings_growth": 71.1259,
+        "gross_margin": 97.6935,
+        "fcf_margin": 89.536,
+        "net_cash_margin": 76.1417
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 8,
+      "ticker": "LLY",
+      "name": "ELI LILLY AND COMPANY",
+      "sector": "Healthcare",
+      "cik": 59478,
+      "score": 74.6032,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 65179000000.0,
+        "revenue_growth": 0.447,
+        "earnings_growth": 0.949,
+        "earnings_basis": "net_income",
+        "gross_margin": 0.8304,
+        "fcf_margin": 0.1377,
+        "net_cash_margin": -0.5155
+      },
+      "percentiles": {
+        "revenue_growth": 96.4726,
+        "earnings_growth": 96.4726,
+        "gross_margin": 95.3125,
+        "fcf_margin": 26.0606,
+        "net_cash_margin": 45.7195
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 9,
+      "ticker": "GE",
+      "name": "GENERAL ELECTRIC COMPANY",
+      "sector": "Industrials",
+      "cik": 40545,
+      "score": 72.4554,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 45855000000.0,
+        "revenue_growth": 0.1848,
+        "earnings_growth": 0.1082,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.1584,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 86.6781,
+        "earnings_growth": 62.5,
+        "gross_margin": null,
+        "fcf_margin": 67.1212,
+        "net_cash_margin": null
+      },
+      "weights": {
+        "revenue_growth": 0.3571,
+        "earnings_growth": 0.3571,
+        "fcf_margin": 0.2857
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MSFT",
+      "name": "MICROSOFT CORP",
+      "sector": "Technology",
+      "cik": 789019,
+      "score": 72.4289,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 331839000000.0,
+        "revenue_growth": 0.1779,
+        "earnings_growth": 0.2078,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.6794,
+        "fcf_margin": 0.2019,
+        "net_cash_margin": 0.1101
+      },
+      "percentiles": {
+        "revenue_growth": 79.4307,
+        "earnings_growth": 63.2063,
+        "gross_margin": 72.9911,
+        "fcf_margin": 60.2746,
+        "net_cash_margin": 91.774
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 11,
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "sector": "Communication",
+      "cik": 1065280,
+      "score": 71.8581,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 45183036000.0,
+        "revenue_growth": 0.1585,
+        "earnings_growth": 0.2792,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.4849,
+        "fcf_margin": 0.2094,
+        "net_cash_margin": -0.0974
+      },
+      "percentiles": {
+        "revenue_growth": 82.7483,
+        "earnings_growth": 87.6284,
+        "gross_margin": 25.5208,
+        "fcf_margin": 75.2706,
+        "net_cash_margin": 69.2111
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 12,
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "sector": "Healthcare",
+      "cik": 1551152,
+      "score": 68.9541,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 61160000000.0,
+        "revenue_growth": 0.0857,
+        "earnings_growth": 0.6499,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.7024,
+        "fcf_margin": 0.2913,
+        "net_cash_margin": -0.9687
+      },
+      "percentiles": {
+        "revenue_growth": 62.9795,
+        "earnings_growth": 88.7329,
+        "gross_margin": 68.2292,
+        "fcf_margin": 89.5455,
+        "net_cash_margin": 19.2168
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 13,
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Communication",
+      "cik": 1652044,
+      "score": 66.8015,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 402836000000.0,
+        "revenue_growth": 0.1509,
+        "earnings_growth": 0.1481,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.5965,
+        "fcf_margin": 0.1819,
+        "net_cash_margin": 0.1944
+      },
+      "percentiles": {
+        "revenue_growth": 75.8134,
+        "earnings_growth": 57.2346,
+        "gross_margin": 55.7292,
+        "fcf_margin": 54.1667,
+        "net_cash_margin": 95.6455
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 14,
+      "ticker": "INTU",
+      "name": "INTUIT INC.",
+      "sector": "Technology",
+      "cik": 896878,
+      "score": 65.7963,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 21448000000.0,
+        "revenue_growth": 0.139,
+        "earnings_growth": 0.1952,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.4039,
+        "net_cash_margin": -0.1382
+      },
+      "percentiles": {
+        "revenue_growth": 65.9461,
+        "earnings_growth": 58.0265,
+        "gross_margin": null,
+        "fcf_margin": 85.6534,
+        "net_cash_margin": 52.0199
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 15,
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "cik": 200406,
+      "score": 64.6308,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 94193000000.0,
+        "revenue_growth": 0.0605,
+        "earnings_growth": 0.3155,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.6788,
+        "fcf_margin": 0.2091,
+        "net_cash_margin": -0.2265
+      },
+      "percentiles": {
+        "revenue_growth": 50.4452,
+        "earnings_growth": 80.3082,
+        "gross_margin": 59.8958,
+        "fcf_margin": 67.7273,
+        "net_cash_margin": 62.7505
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 16,
+      "ticker": "PM",
+      "name": "Philip Morris International Inc.",
+      "sector": "Consumer Staples",
+      "cik": 1413329,
+      "score": 62.6601,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 40648000000.0,
+        "revenue_growth": 0.0731,
+        "earnings_growth": 0.1112,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.6712,
+        "fcf_margin": 0.2623,
+        "net_cash_margin": -0.9905
+      },
+      "percentiles": {
+        "revenue_growth": 66.9949,
+        "earnings_growth": 60.0599,
+        "gross_margin": 81.7708,
+        "fcf_margin": 86.6477,
+        "net_cash_margin": 8.6749
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 17,
+      "ticker": "AMZN",
+      "name": "AMAZON.COM, INC.",
+      "sector": "Consumer Discretionary",
+      "cik": 1018724,
+      "score": 61.9377,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 716924000000.0,
+        "revenue_growth": 0.1238,
+        "earnings_growth": 0.1659,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.5029,
+        "fcf_margin": 0.0107,
+        "net_cash_margin": 0.0762
+      },
+      "percentiles": {
+        "revenue_growth": 78.9954,
+        "earnings_growth": 67.9604,
+        "gross_margin": 68.2292,
+        "fcf_margin": 4.6717,
+        "net_cash_margin": 93.5337
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 18,
+      "ticker": "CSCO",
+      "name": "CISCO SYSTEMS, INC.",
+      "sector": "Technology",
+      "cik": 858877,
+      "score": 61.6378,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 63325000000.0,
+        "revenue_growth": 0.1177,
+        "earnings_growth": 0.3068,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.6452,
+        "fcf_margin": 0.2016,
+        "net_cash_margin": -0.1354
+      },
+      "percentiles": {
+        "revenue_growth": 56.2714,
+        "earnings_growth": 74.9358,
+        "gross_margin": 60.6399,
+        "fcf_margin": 56.392,
+        "net_cash_margin": 56.411
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 19,
+      "ticker": "AMGN",
+      "name": "Amgen Inc.",
+      "sector": "Healthcare",
+      "cik": 318154,
+      "score": 59.8896,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 36751000000.0,
+        "revenue_growth": 0.0995,
+        "earnings_growth": 0.251,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.6725,
+        "fcf_margin": 0.2204,
+        "net_cash_margin": -1.2374
+      },
+      "percentiles": {
+        "revenue_growth": 70.7192,
+        "earnings_growth": 70.5137,
+        "gross_margin": 51.5625,
+        "fcf_margin": 80.0,
+        "net_cash_margin": 5.6466
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 20,
+      "ticker": "RTX",
+      "name": "RTX CORPORATION",
+      "sector": "Industrials",
+      "cik": 101829,
+      "score": 59.6125,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 88603000000.0,
+        "revenue_growth": 0.0974,
+        "earnings_growth": 0.4225,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.0896,
+        "net_cash_margin": -0.2946
+      },
+      "percentiles": {
+        "revenue_growth": 65.0342,
+        "earnings_growth": 87.363,
+        "gross_margin": null,
+        "fcf_margin": 24.2424,
+        "net_cash_margin": 51.4857
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 21,
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "cik": 320193,
+      "score": 59.4474,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 478834000000.0,
+        "revenue_growth": 0.1506,
+        "earnings_growth": 0.188,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.4879,
+        "fcf_margin": 0.2841,
+        "net_cash_margin": -0.0447
+      },
+      "percentiles": {
+        "revenue_growth": 70.4409,
+        "earnings_growth": 54.2166,
+        "gross_margin": 28.1994,
+        "fcf_margin": 70.9754,
+        "net_cash_margin": 65.7201
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 22,
+      "ticker": "SPGI",
+      "name": "S&P Global Inc.",
+      "sector": "Financials",
+      "cik": 64040,
+      "score": 59.329,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 15336000000.0,
+        "revenue_growth": 0.0794,
+        "earnings_growth": 0.1609,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.7025,
+        "fcf_margin": 0.3558,
+        "net_cash_margin": -0.736
+      },
+      "percentiles": {
+        "revenue_growth": 56.5497,
+        "earnings_growth": 64.8545,
+        "gross_margin": 66.1458,
+        "fcf_margin": 70.0758,
+        "net_cash_margin": 33.6066
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 23,
+      "ticker": "BA",
+      "name": "THE BOEING COMPANY",
+      "sector": "Industrials",
+      "cik": 12927,
+      "score": 58.6979,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 89463000000.0,
+        "revenue_growth": 0.345,
+        "earnings_growth": 1.3998,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.0479,
+        "fcf_margin": -0.021,
+        "net_cash_margin": -0.2733
+      },
+      "percentiles": {
+        "revenue_growth": 95.7877,
+        "earnings_growth": 97.1575,
+        "gross_margin": 5.5208,
+        "fcf_margin": 3.6364,
+        "net_cash_margin": 59.375
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 24,
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Technology",
+      "cik": 1108524,
+      "score": 58.6286,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 41525000000.0,
+        "revenue_growth": 0.0958,
+        "earnings_growth": 0.1563,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.7768,
+        "fcf_margin": 0.3468,
+        "net_cash_margin": -0.1713
+      },
+      "percentiles": {
+        "revenue_growth": 45.9118,
+        "earnings_growth": 43.857,
+        "gross_margin": 90.997,
+        "fcf_margin": 80.2557,
+        "net_cash_margin": 43.2377
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 25,
+      "ticker": "COST",
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "sector": "Consumer Staples",
+      "cik": 909832,
+      "score": 54.4628,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 303154000000.0,
+        "revenue_growth": 0.1014,
+        "earnings_growth": 0.1254,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.1282,
+        "fcf_margin": 0.0309,
+        "net_cash_margin": 0.0499
+      },
+      "percentiles": {
+        "revenue_growth": 80.7791,
+        "earnings_growth": 68.3647,
+        "gross_margin": 6.7708,
+        "fcf_margin": 13.5417,
+        "net_cash_margin": 89.6858
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 26,
+      "ticker": "BLK",
+      "name": "BlackRock, Inc.",
+      "sector": "Financials",
+      "cik": 2012383,
+      "score": 53.7802,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 24216000000.0,
+        "revenue_growth": 0.1867,
+        "earnings_growth": -0.0698,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.1467,
+        "net_cash_margin": -0.0537
+      },
+      "percentiles": {
+        "revenue_growth": 91.738,
+        "earnings_growth": 19.3065,
+        "gross_margin": null,
+        "fcf_margin": 29.9242,
+        "net_cash_margin": 79.7814
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 27,
+      "ticker": "ABT",
+      "name": "ABBOTT LABORATORIES",
+      "sector": "Healthcare",
+      "cik": 1800,
+      "score": 52.503,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 44328000000.0,
+        "revenue_growth": 0.0567,
+        "earnings_growth": 0.1799,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.5642,
+        "fcf_margin": 0.1668,
+        "net_cash_margin": -0.09
+      },
+      "percentiles": {
+        "revenue_growth": 44.0753,
+        "earnings_growth": 60.7192,
+        "gross_margin": 28.6458,
+        "fcf_margin": 47.8788,
+        "net_cash_margin": 82.878
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 28,
+      "ticker": "TJX",
+      "name": "The TJX Companies, Inc.",
+      "sector": "Consumer Discretionary",
+      "cik": 109198,
+      "score": 51.3931,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 60372000000.0,
+        "revenue_growth": 0.0712,
+        "earnings_growth": 0.0818,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.3096,
+        "fcf_margin": 0.0814,
+        "net_cash_margin": 0.0557
+      },
+      "percentiles": {
+        "revenue_growth": 61.796,
+        "earnings_growth": 52.8158,
+        "gross_margin": 20.3125,
+        "fcf_margin": 33.7121,
+        "net_cash_margin": 86.3388
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 29,
+      "ticker": "KO",
+      "name": "COCA COLA CO",
+      "sector": "Consumer Staples",
+      "cik": 21344,
+      "score": 51.1173,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 47941000000.0,
+        "revenue_growth": 0.0187,
+        "earnings_growth": 0.3773,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.6163,
+        "fcf_margin": 0.1105,
+        "net_cash_margin": -0.5892
+      },
+      "percentiles": {
+        "revenue_growth": 19.3065,
+        "earnings_growth": 91.0531,
+        "gross_margin": 73.4375,
+        "fcf_margin": 43.6553,
+        "net_cash_margin": 25.2049
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 30,
+      "ticker": "SBUX",
+      "name": "Starbucks Corporation",
+      "sector": "Consumer Discretionary",
+      "cik": 829224,
+      "score": 50.1229,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 37910600000.0,
+        "revenue_growth": 0.0195,
+        "earnings_growth": 0.2569,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.0983,
+        "net_cash_margin": -0.3454
+      },
+      "percentiles": {
+        "revenue_growth": 24.5053,
+        "earnings_growth": 85.9209,
+        "gross_margin": null,
+        "fcf_margin": 50.1263,
+        "net_cash_margin": 33.1512
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 31,
+      "ticker": "IBM",
+      "name": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "sector": "Technology",
+      "cik": 51143,
+      "score": 50.0091,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 67535000000.0,
+        "revenue_growth": 0.0762,
+        "earnings_growth": 0.7588,
+        "earnings_basis": "net_income",
+        "gross_margin": 0.5819,
+        "fcf_margin": 0.1792,
+        "net_cash_margin": -0.6108
+      },
+      "percentiles": {
+        "revenue_growth": 37.9923,
+        "earnings_growth": 89.1053,
+        "gross_margin": 51.8601,
+        "fcf_margin": 39.3466,
+        "net_cash_margin": 17.2424
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 32,
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "sector": "Energy",
+      "cik": 1163165,
+      "score": 49.9764,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 51824000000.0,
+        "revenue_growth": 0.0487,
+        "earnings_growth": -0.136,
+        "earnings_basis": "net_income",
+        "gross_margin": 0.5692,
+        "fcf_margin": null,
+        "net_cash_margin": -0.298
+      },
+      "percentiles": {
+        "revenue_growth": 63.9555,
+        "earnings_growth": 37.7568,
+        "gross_margin": 68.2292,
+        "fcf_margin": null,
+        "net_cash_margin": 28.791
+      },
+      "weights": {
+        "revenue_growth": 0.3125,
+        "earnings_growth": 0.3125,
+        "gross_margin": 0.1875,
+        "net_cash_margin": 0.1875
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 33,
+      "ticker": "HON",
+      "name": "Honeywell International Inc",
+      "sector": "Industrials",
+      "cik": 773840,
+      "score": 48.5526,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 37442000000.0,
+        "revenue_growth": 0.0785,
+        "earnings_growth": 0.06,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.3693,
+        "fcf_margin": 0.1448,
+        "net_cash_margin": -0.4304
+      },
+      "percentiles": {
+        "revenue_growth": 55.2397,
+        "earnings_growth": 48.3904,
+        "gross_margin": 48.0208,
+        "fcf_margin": 57.5758,
+        "net_cash_margin": 26.1783
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 34,
+      "ticker": "ETN",
+      "name": "EATON CORPORATION plc",
+      "sector": "Industrials",
+      "cik": 1551182,
+      "score": 48.223,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 27448000000.0,
+        "revenue_growth": 0.1033,
+        "earnings_growth": 0.0124,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.3759,
+        "fcf_margin": 0.1294,
+        "net_cash_margin": -0.3312
+      },
+      "percentiles": {
+        "revenue_growth": 72.089,
+        "earnings_growth": 32.911,
+        "gross_margin": 59.0625,
+        "fcf_margin": 38.7879,
+        "net_cash_margin": 35.707
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 35,
+      "ticker": "MCD",
+      "name": "MCDONALDS CORP",
+      "sector": "Consumer Discretionary",
+      "cik": 63908,
+      "score": 47.1212,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 26885000000.0,
+        "revenue_growth": 0.0372,
+        "earnings_growth": 0.0581,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.2673,
+        "net_cash_margin": -1.485
+      },
+      "percentiles": {
+        "revenue_growth": 47.3364,
+        "earnings_growth": 45.2055,
+        "gross_margin": null,
+        "fcf_margin": 82.197,
+        "net_cash_margin": 3.1876
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 36,
+      "ticker": "EOG",
+      "name": "EOG RESOURCES, INC.",
+      "sector": "Energy",
+      "cik": 821189,
+      "score": 46.9993,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 22632000000.0,
+        "revenue_growth": -0.045,
+        "earnings_growth": -0.21,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.4226,
+        "net_cash_margin": -0.2006
+      },
+      "percentiles": {
+        "revenue_growth": 20.4623,
+        "earnings_growth": 23.2021,
+        "gross_margin": null,
+        "fcf_margin": 90.5303,
+        "net_cash_margin": 72.8484
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 37,
+      "ticker": "MRK",
+      "name": "Merck & Co., Inc.",
+      "sector": "Healthcare",
+      "cik": 310158,
+      "score": 44.8609,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 65011000000.0,
+        "revenue_growth": 0.0131,
+        "earnings_growth": 0.0664,
+        "earnings_basis": "net_income",
+        "gross_margin": 0.748,
+        "fcf_margin": 0.1901,
+        "net_cash_margin": -0.5304
+      },
+      "percentiles": {
+        "revenue_growth": 15.3767,
+        "earnings_growth": 44.0753,
+        "gross_margin": 84.8958,
+        "fcf_margin": 57.4242,
+        "net_cash_margin": 38.5246
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 38,
+      "ticker": "ORCL",
+      "name": "ORACLE CORP",
+      "sector": "Technology",
+      "cik": 1341439,
+      "score": 44.8306,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 67357000000.0,
+        "revenue_growth": 0.1735,
+        "earnings_growth": 0.1656,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": -0.3516,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 75.6207,
+        "earnings_growth": 48.3519,
+        "gross_margin": null,
+        "fcf_margin": 1.9413,
+        "net_cash_margin": null
+      },
+      "weights": {
+        "revenue_growth": 0.3571,
+        "earnings_growth": 0.3571,
+        "fcf_margin": 0.2857
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 39,
+      "ticker": "LMT",
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "sector": "Industrials",
+      "cik": 936468,
+      "score": 43.8102,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 75048000000.0,
+        "revenue_growth": 0.0564,
+        "earnings_growth": 0.1024,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.1015,
+        "fcf_margin": 0.092,
+        "net_cash_margin": -0.2342
+      },
+      "percentiles": {
+        "revenue_growth": 43.3904,
+        "earnings_growth": 56.8151,
+        "gross_margin": 17.6042,
+        "fcf_margin": 30.7576,
+        "net_cash_margin": 66.4447
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 40,
+      "ticker": "TMUS",
+      "name": "T-MOBILE US, INC.",
+      "sector": "Communication",
+      "cik": 1283699,
+      "score": 43.2855,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 88309000000.0,
+        "revenue_growth": 0.0849,
+        "earnings_growth": 0.0149,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.2038,
+        "net_cash_margin": -0.9137
+      },
+      "percentiles": {
+        "revenue_growth": 57.9195,
+        "earnings_growth": 26.1558,
+        "gross_margin": null,
+        "fcf_margin": 66.6126,
+        "net_cash_margin": 16.3422
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 41,
+      "ticker": "PG",
+      "name": "PROCTER & GAMBLE Co",
+      "sector": "Consumer Staples",
+      "cik": 80424,
+      "score": 42.9938,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 87032000000.0,
+        "revenue_growth": 0.0326,
+        "earnings_growth": -0.0344,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.5018,
+        "fcf_margin": 0.174,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 37.9709,
+        "earnings_growth": 33.8613,
+        "gross_margin": 43.2292,
+        "fcf_margin": 60.5114,
+        "net_cash_margin": null
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "gross_margin": 0.1765,
+        "fcf_margin": 0.2353
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 42,
+      "ticker": "DIS",
+      "name": "WALT DISNEY CO/",
+      "sector": "Communication",
+      "cik": 1744489,
+      "score": 41.9207,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 102344000000.0,
+        "revenue_growth": 0.0839,
+        "earnings_growth": 0.124,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.1033,
+        "net_cash_margin": -0.3693
+      },
+      "percentiles": {
+        "revenue_growth": 50.9846,
+        "earnings_growth": 48.9298,
+        "gross_margin": null,
+        "fcf_margin": 18.3442,
+        "net_cash_margin": 46.5676
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 43,
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "sector": "Energy",
+      "cik": 1510295,
+      "score": 41.8982,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 132699000000.0,
+        "revenue_growth": -0.0444,
+        "earnings_growth": 0.22,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.0999,
+        "fcf_margin": 0.0359,
+        "net_cash_margin": -0.2022
+      },
+      "percentiles": {
+        "revenue_growth": 33.6473,
+        "earnings_growth": 81.0788,
+        "gross_margin": 9.8958,
+        "fcf_margin": 14.0152,
+        "net_cash_margin": 59.5287
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 44,
+      "ticker": "T",
+      "name": "AT&T INC.",
+      "sector": "Communication",
+      "cik": 732717,
+      "score": 41.6499,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 125648000000.0,
+        "revenue_growth": 0.0271,
+        "earnings_growth": 0.2684,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.1547,
+        "net_cash_margin": -0.9271
+      },
+      "percentiles": {
+        "revenue_growth": 28.2962,
+        "earnings_growth": 80.6935,
+        "gross_margin": null,
+        "fcf_margin": 33.8203,
+        "net_cash_margin": 9.2725
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 45,
+      "ticker": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "sector": "Healthcare",
+      "cik": 731766,
+      "score": 39.4178,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 447567000000.0,
+        "revenue_growth": 0.1181,
+        "earnings_growth": -0.4126,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.0359,
+        "net_cash_margin": -0.0988
+      },
+      "percentiles": {
+        "revenue_growth": 79.1438,
+        "earnings_growth": 3.5274,
+        "gross_margin": null,
+        "fcf_margin": 7.4242,
+        "net_cash_margin": 75.6831
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 46,
+      "ticker": "TXN",
+      "name": "TEXAS INSTRUMENTS INC",
+      "sector": "Technology",
+      "cik": 97476,
+      "score": 39.2086,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 17682000000.0,
+        "revenue_growth": 0.1305,
+        "earnings_growth": 0.1021,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.5702,
+        "fcf_margin": 0.1472,
+        "net_cash_margin": -0.5184
+      },
+      "percentiles": {
+        "revenue_growth": 61.4512,
+        "earnings_growth": 31.4426,
+        "gross_margin": 47.247,
+        "fcf_margin": 27.036,
+        "net_cash_margin": 23.2728
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 47,
+      "ticker": "AMAT",
+      "name": "APPLIED MATERIALS INC /DE",
+      "sector": "Technology",
+      "cik": 6951,
+      "score": 38.7859,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 28368000000.0,
+        "revenue_growth": 0.0439,
+        "earnings_growth": 0.0536,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.4867,
+        "fcf_margin": 0.2009,
+        "net_cash_margin": 0.0747
+      },
+      "percentiles": {
+        "revenue_growth": 23.5231,
+        "earnings_growth": 23.5231,
+        "gross_margin": 23.5863,
+        "fcf_margin": 52.5095,
+        "net_cash_margin": 86.5632
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 48,
+      "ticker": "UNP",
+      "name": "UNION PACIFIC CORP",
+      "sector": "Industrials",
+      "cik": 100885,
+      "score": 38.2348,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 24510000000.0,
+        "revenue_growth": 0.0107,
+        "earnings_growth": 0.0137,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.2244,
+        "net_cash_margin": -1.2463
+      },
+      "percentiles": {
+        "revenue_growth": 19.6918,
+        "earnings_growth": 38.5959,
+        "gross_margin": null,
+        "fcf_margin": 85.7576,
+        "net_cash_margin": 5.1742
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 49,
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "sector": "Consumer Staples",
+      "cik": 104169,
+      "score": 38.1619,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 706413000000.0,
+        "revenue_growth": 0.0473,
+        "earnings_growth": 0.0163,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.2421,
+        "fcf_margin": 0.0211,
+        "net_cash_margin": -0.0388
+      },
+      "percentiles": {
+        "revenue_growth": 47.6455,
+        "earnings_growth": 45.5908,
+        "gross_margin": 14.0625,
+        "fcf_margin": 5.7765,
+        "net_cash_margin": 77.2541
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 50,
+      "ticker": "DHR",
+      "name": "DANAHER CORPORATION",
+      "sector": "Healthcare",
+      "cik": 313616,
+      "score": 37.4968,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 24568000000.0,
+        "revenue_growth": 0.029,
+        "earnings_growth": -0.0356,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.5911,
+        "fcf_margin": 0.2141,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 26.5411,
+        "earnings_growth": 18.1164,
+        "gross_margin": 39.0625,
+        "fcf_margin": 74.2424,
+        "net_cash_margin": null
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "gross_margin": 0.1765,
+        "fcf_margin": 0.2353
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 51,
+      "ticker": "ACN",
+      "name": "Accenture plc",
+      "sector": "Technology",
+      "cik": 1467373,
+      "score": 37.3699,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 74183445000.0,
+        "revenue_growth": 0.0647,
+        "earnings_growth": 0.1154,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.3205,
+        "fcf_margin": 0.1566,
+        "net_cash_margin": 0.0383
+      },
+      "percentiles": {
+        "revenue_growth": 32.1276,
+        "earnings_growth": 37.3074,
+        "gross_margin": 10.6399,
+        "fcf_margin": 31.6761,
+        "net_cash_margin": 80.5328
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 52,
+      "ticker": "CL",
+      "name": "COLGATE-PALMOLIVE COMPANY",
+      "sector": "Consumer Staples",
+      "cik": 21665,
+      "score": 37.2946,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 20382000000.0,
+        "revenue_growth": 0.014,
+        "earnings_growth": -0.2254,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.6011,
+        "fcf_margin": 0.1783,
+        "net_cash_margin": -0.3234
+      },
+      "percentiles": {
+        "revenue_growth": 11.6866,
+        "earnings_growth": 13.1421,
+        "gross_margin": 66.1458,
+        "fcf_margin": 68.2765,
+        "net_cash_margin": 50.0683
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 53,
+      "ticker": "AXP",
+      "name": "AMERICAN EXPRESS CO",
+      "sector": "Financials",
+      "cik": 4962,
+      "score": 36.2514,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 41304000000.0,
+        "revenue_growth": 0.0639,
+        "earnings_growth": -0.2066,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.3874,
+        "net_cash_margin": -1.3472
+      },
+      "percentiles": {
+        "revenue_growth": 39.2551,
+        "earnings_growth": 8.262,
+        "gross_margin": null,
+        "fcf_margin": 87.5,
+        "net_cash_margin": 9.5628
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 54,
+      "ticker": "HD",
+      "name": "HOME DEPOT, INC.",
+      "sector": "Consumer Discretionary",
+      "cik": 354950,
+      "score": 35.107,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 164683000000.0,
+        "revenue_growth": 0.0324,
+        "earnings_growth": -0.0295,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.3332,
+        "fcf_margin": 0.0768,
+        "net_cash_margin": -0.2915
+      },
+      "percentiles": {
+        "revenue_growth": 40.411,
+        "earnings_growth": 33.4855,
+        "gross_margin": 30.7292,
+        "fcf_margin": 27.399,
+        "net_cash_margin": 43.6248
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 55,
+      "ticker": "TMO",
+      "name": "THERMO FISHER SCIENTIFIC INC.",
+      "sector": "Healthcare",
+      "cik": 97745,
+      "score": 34.0432,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 44556000000.0,
+        "revenue_growth": 0.0391,
+        "earnings_growth": 0.0557,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.1412,
+        "net_cash_margin": -0.6524
+      },
+      "percentiles": {
+        "revenue_growth": 34.9658,
+        "earnings_growth": 37.0205,
+        "gross_margin": null,
+        "fcf_margin": 31.8182,
+        "net_cash_margin": 30.51
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 56,
+      "ticker": "LOW",
+      "name": "LOWE\u2019S COMPANIES, INC.",
+      "sector": "Consumer Discretionary",
+      "cik": 60667,
+      "score": 33.3251,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 86286000000.0,
+        "revenue_growth": 0.0312,
+        "earnings_growth": -0.0299,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.3348,
+        "fcf_margin": 0.0887,
+        "net_cash_margin": -0.4458
+      },
+      "percentiles": {
+        "revenue_growth": 34.1705,
+        "earnings_growth": 27.2451,
+        "gross_margin": 40.1042,
+        "fcf_margin": 41.5404,
+        "net_cash_margin": 24.3169
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 57,
+      "ticker": "CAT",
+      "name": "CATERPILLAR INC",
+      "sector": "Industrials",
+      "cik": 18230,
+      "score": 33.2386,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 67589000000.0,
+        "revenue_growth": 0.0429,
+        "earnings_growth": -0.147,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.3379,
+        "fcf_margin": 0.1319,
+        "net_cash_margin": -0.3065
+      },
+      "percentiles": {
+        "revenue_growth": 35.6507,
+        "earnings_growth": 13.3219,
+        "gross_margin": 36.9792,
+        "fcf_margin": 44.5455,
+        "net_cash_margin": 43.5963
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 58,
+      "ticker": "NKE",
+      "name": "NIKE, Inc.",
+      "sector": "Consumer Discretionary",
+      "cik": 320187,
+      "score": 32.234,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 46398000000.0,
+        "revenue_growth": 0.0019,
+        "earnings_growth": -0.0345,
+        "earnings_basis": "net_income",
+        "gross_margin": 0.4291,
+        "fcf_margin": 0.0471,
+        "net_cash_margin": -0.0082
+      },
+      "percentiles": {
+        "revenue_growth": 14.8402,
+        "earnings_growth": 19.6347,
+        "gross_margin": 53.6458,
+        "fcf_margin": 20.3283,
+        "net_cash_margin": 76.6849
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 59,
+      "ticker": "PEP",
+      "name": "PEPSICO INC",
+      "sector": "Consumer Staples",
+      "cik": 77476,
+      "score": 31.285,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 93925000000.0,
+        "revenue_growth": 0.0225,
+        "earnings_growth": -0.1078,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.5415,
+        "fcf_margin": 0.0817,
+        "net_cash_margin": -0.392
+      },
+      "percentiles": {
+        "revenue_growth": 26.9264,
+        "earnings_growth": 23.5017,
+        "gross_margin": 52.6042,
+        "fcf_margin": 25.0947,
+        "net_cash_margin": 38.4563
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 60,
+      "ticker": "PFE",
+      "name": "PFIZER INC",
+      "sector": "Healthcare",
+      "cik": 78003,
+      "score": 29.3126,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 62579000000.0,
+        "revenue_growth": -0.0165,
+        "earnings_growth": -0.0324,
+        "earnings_basis": "net_income",
+        "gross_margin": 0.7433,
+        "fcf_margin": 0.145,
+        "net_cash_margin": -1.0147
+      },
+      "percentiles": {
+        "revenue_growth": 7.637,
+        "earnings_growth": 25.1712,
+        "gross_margin": 77.6042,
+        "fcf_margin": 38.3333,
+        "net_cash_margin": 12.0219
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 61,
+      "ticker": "MDLZ",
+      "name": "Mondelez International, Inc.",
+      "sector": "Consumer Staples",
+      "cik": 1103982,
+      "score": 29.183,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 38537000000.0,
+        "revenue_growth": 0.0575,
+        "earnings_growth": -0.4408,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.2838,
+        "fcf_margin": 0.0839,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 56.6353,
+        "earnings_growth": 3.4675,
+        "gross_margin": 22.3958,
+        "fcf_margin": 32.1023,
+        "net_cash_margin": null
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "gross_margin": 0.1765,
+        "fcf_margin": 0.2353
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 62,
+      "ticker": "VZ",
+      "name": "Verizon Communications Inc.",
+      "sector": "Communication",
+      "cik": 732712,
+      "score": 26.6093,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 138191000000.0,
+        "revenue_growth": 0.0252,
+        "earnings_growth": 0.02,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": -0.8719
+      },
+      "percentiles": {
+        "revenue_growth": 21.3613,
+        "earnings_growth": 33.7757,
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": 23.4119
+      },
+      "weights": {
+        "revenue_growth": 0.3846,
+        "earnings_growth": 0.3846,
+        "net_cash_margin": 0.2308
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 63,
+      "ticker": "UPS",
+      "name": "United Parcel Service, Inc.",
+      "sector": "Industrials",
+      "cik": 1090727,
+      "score": 26.5183,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 88661000000.0,
+        "revenue_growth": -0.0265,
+        "earnings_growth": -0.071,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.0537,
+        "net_cash_margin": -0.1996
+      },
+      "percentiles": {
+        "revenue_growth": 10.5822,
+        "earnings_growth": 21.7466,
+        "gross_margin": null,
+        "fcf_margin": 14.697,
+        "net_cash_margin": 76.793
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 64,
+      "ticker": "QCOM",
+      "name": "QUALCOMM INC/DE",
+      "sector": "Technology",
+      "cik": 804328,
+      "score": 25.2896,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2026,
+        "revenue": 43120000000.0,
+        "revenue_growth": -0.0263,
+        "earnings_growth": -0.2992,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.531,
+        "fcf_margin": 0.2006,
+        "net_cash_margin": -0.1608
+      },
+      "percentiles": {
+        "revenue_growth": 5.3296,
+        "earnings_growth": 4.6447,
+        "gross_margin": 39.5089,
+        "fcf_margin": 48.6269,
+        "net_cash_margin": 47.6288
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 65,
+      "ticker": "CVX",
+      "name": "Chevron Corp",
+      "sector": "Energy",
+      "cik": 93410,
+      "score": 24.2569,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 184432000000.0,
+        "revenue_growth": -0.0464,
+        "earnings_growth": -0.3036,
+        "earnings_basis": "net_income",
+        "gross_margin": 0.4133,
+        "fcf_margin": 0.09,
+        "net_cash_margin": -0.2157
+      },
+      "percentiles": {
+        "revenue_growth": 7.2774,
+        "earnings_growth": 7.9623,
+        "gross_margin": 40.1042,
+        "fcf_margin": 37.5,
+        "net_cash_margin": 46.209
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 66,
+      "ticker": "CMCSA",
+      "name": "COMCAST CORPORATION",
+      "sector": "Communication",
+      "cik": 1166691,
+      "score": 21.8639,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 123707000000.0,
+        "revenue_growth": -0.0002,
+        "earnings_growth": -0.1127,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.177,
+        "net_cash_margin": -0.6749
+      },
+      "percentiles": {
+        "revenue_growth": 8.9469,
+        "earnings_growth": 10.3168,
+        "gross_margin": null,
+        "fcf_margin": 44.7511,
+        "net_cash_margin": 32.1209
+      },
+      "weights": {
+        "revenue_growth": 0.2941,
+        "earnings_growth": 0.2941,
+        "fcf_margin": 0.2353,
+        "net_cash_margin": 0.1765
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 67,
+      "ticker": "TGT",
+      "name": "TARGET CORPORATION",
+      "sector": "Consumer Discretionary",
+      "cik": 27419,
+      "score": 17.6965,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 104780000000.0,
+        "revenue_growth": -0.0168,
+        "earnings_growth": -0.0807,
+        "earnings_basis": "operating_income",
+        "gross_margin": 0.2793,
+        "fcf_margin": 0.0271,
+        "net_cash_margin": -0.085
+      },
+      "percentiles": {
+        "revenue_growth": 7.2298,
+        "earnings_growth": 11.3394,
+        "gross_margin": 9.8958,
+        "fcf_margin": 11.7424,
+        "net_cash_margin": 61.4754
+      },
+      "weights": {
+        "revenue_growth": 0.25,
+        "earnings_growth": 0.25,
+        "gross_margin": 0.15,
+        "fcf_margin": 0.2,
+        "net_cash_margin": 0.15
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 68,
+      "ticker": "DE",
+      "name": "DEERE & CO",
+      "sector": "Industrials",
+      "cik": 315189,
+      "score": 17.1365,
+      "sector_relative": true,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 45684000000.0,
+        "revenue_growth": -0.1166,
+        "earnings_growth": -0.3024,
+        "earnings_basis": "operating_income",
+        "gross_margin": null,
+        "fcf_margin": 0.1335,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 2.8425,
+        "earnings_growth": 4.8973,
+        "gross_margin": null,
+        "fcf_margin": 50.303,
+        "net_cash_margin": null
+      },
+      "weights": {
+        "revenue_growth": 0.3571,
+        "earnings_growth": 0.3571,
+        "fcf_margin": 0.2857
+      },
+      "summary": null,
+      "note": null,
+      "error": null
+    },
+    {
+      "rank": 69,
+      "ticker": "BAC",
+      "name": "BANK OF AMERICA CORP /DE/",
+      "sector": "Financials",
+      "cik": 70858,
+      "score": null,
+      "sector_relative": false,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 113097000000.0,
+        "revenue_growth": 0.0684,
+        "earnings_growth": 0.1311,
+        "earnings_basis": "net_income",
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 46.875,
+        "earnings_growth": 56.5497,
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "weights": {},
+      "summary": null,
+      "note": "Not scored: 2 comparable figures, and 3 are required.",
+      "error": null
+    },
+    {
+      "rank": 70,
+      "ticker": "GS",
+      "name": "The Goldman Sachs Group, Inc.",
+      "sector": "Financials",
+      "cik": 886982,
+      "score": null,
+      "sector_relative": false,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 58283000000.0,
+        "revenue_growth": 0.0892,
+        "earnings_growth": 0.2031,
+        "earnings_basis": "net_income",
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 65.5394,
+        "earnings_growth": 76.5839,
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "weights": {},
+      "summary": null,
+      "note": "Not scored: 2 comparable figures, and 3 are required.",
+      "error": null
+    },
+    {
+      "rank": 71,
+      "ticker": "JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "sector": "Financials",
+      "cik": 19617,
+      "score": null,
+      "sector_relative": false,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 182447000000.0,
+        "revenue_growth": 0.0275,
+        "earnings_growth": -0.0243,
+        "earnings_basis": "net_income",
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 22.7312,
+        "earnings_growth": 30.351,
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "weights": {},
+      "summary": null,
+      "note": "Not scored: 2 comparable figures, and 3 are required.",
+      "error": null
+    },
+    {
+      "rank": 72,
+      "ticker": "MS",
+      "name": "MORGAN STANLEY",
+      "sector": "Financials",
+      "cik": 895421,
+      "score": null,
+      "sector_relative": false,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 70645000000.0,
+        "revenue_growth": 0.1438,
+        "earnings_growth": 0.2592,
+        "earnings_basis": "net_income",
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 80.6935,
+        "earnings_growth": 86.2586,
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "weights": {},
+      "summary": null,
+      "note": "Not scored: 2 comparable figures, and 3 are required.",
+      "error": null
+    },
+    {
+      "rank": 73,
+      "ticker": "WFC",
+      "name": "WELLS FARGO & COMPANY/MN",
+      "sector": "Financials",
+      "cik": 72971,
+      "score": null,
+      "sector_relative": false,
+      "metrics": {
+        "fiscal_year": 2025,
+        "revenue": 83699000000.0,
+        "revenue_growth": 0.017,
+        "earnings_growth": 0.0819,
+        "earnings_basis": "net_income",
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "percentiles": {
+        "revenue_growth": 12.3716,
+        "earnings_growth": 44.8202,
+        "gross_margin": null,
+        "fcf_margin": null,
+        "net_cash_margin": null
+      },
+      "weights": {},
+      "summary": null,
+      "note": "Not scored: 2 comparable figures, and 3 are required.",
+      "error": null
+    }
+  ]
+}
