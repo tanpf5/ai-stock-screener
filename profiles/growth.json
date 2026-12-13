@@ -1,0 +1,9 @@
+{
+  "risk": "aggressive",
+  "philosophy": "愿意接受短期利润波动。优先选择收入高速增长、能靠自身现金流再投资的企业。关注利润反弹是否有收入增长支撑，明确列出尚需验证的风险。",
+  "minimums": {
+    "revenue_growth": 0.15,
+    "fcf_margin": 0.0
+  },
+  "exclude_tickers": []
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "request_ids": {
+      "en": "c43a939bd00d74fe0d63",
+      "zh": "07222911c8a1750db1de"
+    },
+    "limitations": {
+      "en": "This annual snapshot cannot establish persistence or valuation. Fiscal years differ across companies. The shortlist gives more weight to growth backed by cash and a visible balance sheet than to a single jump in earnings.",
+      "zh": "各公司的财年截止时间不同，仅凭这份年度快照还无法判断增长能否持续或估值是否合理。相比单年利润大增，本次更看重有现金流支撑的增长，以及可以从资产负债表核实的财务实力。"
+    },
+    "picks": [
+      {
+        "ticker": "NVDA",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "net_cash_margin",
+        "en": {
+          "thesis": "Exceptional sales growth translated into the strongest cash margin among these finalists.",
+          "risk": "The net cash cushion is small relative to revenue. Check how cash generation holds up at a slower growth rate."
+        },
+        "zh": {
+          "thesis": "营收高速增长，自由现金流率也在入选公司中位居首位。",
+          "risk": "净现金占营收的比例较低，需要观察增长放缓时公司还能产生多少现金。"
+        }
+      },
+      {
+        "ticker": "META",
+        "strength_metric": "gross_margin",
+        "risk_metric": "revenue_growth",
+        "en": {
+          "thesis": "High gross margin, double-digit sales growth and net cash leave room for reinvestment.",
+          "risk": "One year of sales growth cannot establish how long this pace can last."
+        },
+        "zh": {
+          "thesis": "毛利率高、营收保持两位数增长，账上还有净现金，具备继续投资的空间。",
+          "risk": "目前只有一年的营收增速，还无法判断这一增速能维持多久。"
+        }
+      },
+      {
+        "ticker": "AMD",
+        "strength_metric": "revenue_growth",
+        "risk_metric": "earnings_growth",
+        "en": {
+          "thesis": "Sales grew rapidly and the largest net cash cushion among the finalists supports reinvestment.",
+          "risk": "Profit grew much faster than sales. Check the prior profit base before extrapolating."
+        },
+        "zh": {
+          "thesis": "营收快速增长，净现金占营收的比例在入选公司中最高，为再投资提供了缓冲。",
+          "risk": "利润增速远超营收增速。需要先核实上年利润基数，再判断这一增速是否可持续。"
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "strength_metric": "net_cash_margin",
+        "risk_metric": "earnings_growth",
+        "en": {
+          "thesis": "Net cash complements a positive cash margin and broadly matched sales and earnings growth.",
+          "risk": "Earnings grew faster than sales. Check how much of that gap came from repeatable margin gains."
+        },
+        "zh": {
+          "thesis": "净现金和正自由现金流提供了资金保障，营收与利润增速也较为接近。",
+          "risk": "利润增速略高于营收增速，需要核实利润率改善中有多少能够延续。"
+        }
+      },
+      {
+        "ticker": "NOW",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "gross_margin",
+        "en": {
+          "thesis": "Sales growth came with high gross and free cash flow margins.",
+          "risk": "Gross margin alone cannot establish financial resilience. The net cash figure is missing."
+        },
+        "zh": {
+          "thesis": "营收增长的同时，毛利率和自由现金流率都处于较高水平。",
+          "risk": "缺少净现金数据，单凭毛利率还无法判断财务是否稳健。"
+        }
+      },
+      {
+        "ticker": "ADBE",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "revenue_growth",
+        "en": {
+          "thesis": "Strong cash generation and a positive net cash position support further investment.",
+          "risk": "Sales growth trails that of the other finalists. Check whether faster profit growth can persist."
+        },
+        "zh": {
+          "thesis": "自由现金流充足，且公司持有净现金，有能力继续投入。",
+          "risk": "营收增速落后于其他入选公司，需要核实利润能否持续跑赢营收。"
+        }
+      },
+      {
+        "ticker": "GOOGL",
+        "strength_metric": "net_cash_margin",
+        "risk_metric": "fcf_margin",
+        "en": {
+          "thesis": "A substantial net cash position and closely matched growth in sales and earnings improve the balance of growth and resilience.",
+          "risk": "The cash margin trails most finalists. Check whether additional investment is consuming more operating cash."
+        },
+        "zh": {
+          "thesis": "净现金较充裕，营收和利润增速接近，兼顾增长与财务稳健性。",
+          "risk": "自由现金流率低于多数入选公司，需要检查新增投资占用了多少经营现金流。"
+        }
+      },
+      {
+        "ticker": "AVGO",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "net_cash_margin",
+        "en": {
+          "thesis": "A high cash margin supports the case for further research despite the much faster rise in earnings than in sales.",
+          "risk": "Net debt is large relative to sales. Check interest expense and the debt maturity schedule."
+        },
+        "zh": {
+          "thesis": "尽管利润增速远高于营收增速，较高的自由现金流率仍值得进一步研究。",
+          "risk": "净负债相对营收较高，需要核实利息支出和债务到期安排。"
+        }
+      },
+      {
+        "ticker": "BKNG",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "revenue_growth",
+        "en": {
+          "thesis": "The cash margin stands out even with moderate sales growth and a modest net debt position.",
+          "risk": "Revenue grew more slowly than at most finalists. Missing gross margin makes the source of cash conversion harder to assess."
+        },
+        "zh": {
+          "thesis": "营收增速较温和，净负债相对较低，自由现金流率表现突出。",
+          "risk": "营收增速低于多数入选公司。由于缺少毛利率数据，现金转化表现的来源还需要核实。"
+        }
+      },
+      {
+        "ticker": "LLY",
+        "strength_metric": "revenue_growth",
+        "risk_metric": "fcf_margin",
+        "en": {
+          "thesis": "Rapid revenue growth alongside high gross margin supports a closer look despite the lower quantitative rank.",
+          "risk": "Only a small share of sales reached free cash flow compared with peers on this list. Check reinvestment needs and leverage."
+        },
+        "zh": {
+          "thesis": "虽然量化排名靠后，但营收增长迅速、毛利率高，值得进一步研究。",
+          "risk": "与其他入选公司相比，自由现金流占营收的比例偏低，需要核实再投资需求和负债水平。"
+        }
+      }
+    ]
+  },
+  {
+    "request_ids": {
+      "en": "306aefacc36a8ee9c2f0",
+      "zh": "34bffe8609738d293598"
+    },
+    "limitations": {
+      "zh": "样本只包含年度数据，无法验证增长是否加速、现金流能否持续，或当前估值是否合理。入选更看重收入扩张和自我融资能力，利润反弹只作辅助证据。",
+      "en": "This annual snapshot cannot establish whether growth is accelerating, cash generation will persist or current valuations are reasonable. The review prioritizes sales growth and the ability to fund reinvestment internally. A rebound in profit is supporting evidence only."
+    },
+    "picks": [
+      {
+        "ticker": "NVDA",
+        "strength_metric": "revenue_growth",
+        "risk_metric": "earnings_growth",
+        "zh": {
+          "thesis": "营收和利润同步快速增长，自由现金流率也领先，扩张有内部资金支持。",
+          "risk": "利润增速略低于营收增速，需要检查毛利率和增量投入的变化。"
+        },
+        "en": {
+          "thesis": "Sales and profits grew rapidly together. A leading free cash flow margin supports internally funded expansion.",
+          "risk": "Profit growth lagged sales slightly. Check gross margins and the cost of additional investment."
+        }
+      },
+      {
+        "ticker": "AMD",
+        "strength_metric": "revenue_growth",
+        "risk_metric": "earnings_growth",
+        "zh": {
+          "thesis": "收入快速扩张，净现金相对营收较多，能为再投资提供缓冲。",
+          "risk": "利润增速远高于营收增速，先核对上年利润基数和一次性项目。"
+        },
+        "en": {
+          "thesis": "Fast sales growth and high net cash relative to revenue give the company room to reinvest.",
+          "risk": "Profit growth far exceeded sales growth. Check the prior-year base and one-off items."
+        }
+      },
+      {
+        "ticker": "LLY",
+        "strength_metric": "revenue_growth",
+        "risk_metric": "fcf_margin",
+        "zh": {
+          "thesis": "收入增速在候选中仅次于 NVDA，高毛利率为进一步投入提供空间。",
+          "risk": "自由现金流率在候选中偏低，且存在净负债，需要核实扩张对外部资金的依赖。"
+        },
+        "en": {
+          "thesis": "Sales growth ranked second only to NVDA among the candidates. High gross margins leave room for investment.",
+          "risk": "A relatively low free cash flow margin and net debt warrant checking how much expansion depends on external financing."
+        }
+      },
+      {
+        "ticker": "AVGO",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "net_cash_margin",
+        "zh": {
+          "thesis": "收入增长超过两成，现金转化率也很突出，满足增长和再投资两项偏好。",
+          "risk": "净负债相对收入较高，需检查偿债对可再投资现金的挤压。"
+        },
+        "en": {
+          "thesis": "Sales grew more than 20% and cash conversion was strong, supporting both growth and reinvestment.",
+          "risk": "Net debt is high relative to sales. Check how much debt service leaves for reinvestment."
+        }
+      },
+      {
+        "ticker": "NOW",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "earnings_growth",
+        "zh": {
+          "thesis": "高自由现金流率配合两成以上的营收增长，支持靠经营现金扩张的假设。",
+          "risk": "利润增长快于收入增长，需验证费用率改善能否持续，且净现金数据缺失。"
+        },
+        "en": {
+          "thesis": "A high free cash flow margin and sales growth above 20% support the case for self-funded expansion.",
+          "risk": "Profit grew faster than sales. Check whether expense ratios can keep improving. Net cash data is missing."
+        }
+      },
+      {
+        "ticker": "META",
+        "strength_metric": "revenue_growth",
+        "risk_metric": "gross_margin",
+        "zh": {
+          "thesis": "收入和利润增速相近，同时保持正净现金，对利润反弹的依赖较小。",
+          "risk": "高毛利率与自由现金流率之间仍有明显差距，需要核实资本开支和成本结构。"
+        },
+        "en": {
+          "thesis": "Sales and profits grew at similar rates and net cash was positive. Growth depended less on a profit rebound.",
+          "risk": "Gross margin exceeds free cash flow margin by a wide margin. Check capital spending and the cost structure."
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "strength_metric": "net_cash_margin",
+        "risk_metric": "fcf_margin",
+        "zh": {
+          "thesis": "收入、利润同步增长，净现金为持续投入提供一定余地。",
+          "risk": "自由现金流率低于部分高增长候选，需确认新增投资的现金回报。"
+        },
+        "en": {
+          "thesis": "Sales and profits expanded together. Net cash adds flexibility for continued investment.",
+          "risk": "Cash conversion trails some other fast growers. Check the cash returns on new investments."
+        }
+      },
+      {
+        "ticker": "AAPL",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "revenue_growth",
+        "zh": {
+          "thesis": "现金转化好于多数候选，即使收入增速相对温和，也有内部再投资能力。",
+          "risk": "收入增速刚过筛选门槛，需验证后续增长。"
+        },
+        "en": {
+          "thesis": "Cash conversion exceeded most candidates, allowing reinvestment even at a more moderate pace of sales growth.",
+          "risk": "Sales growth only just cleared the threshold. Verify the trend in subsequent periods."
+        }
+      },
+      {
+        "ticker": "GOOGL",
+        "strength_metric": "net_cash_margin",
+        "risk_metric": "revenue_growth",
+        "zh": {
+          "thesis": "净现金储备相对充足，收入与利润增速接近，增长有财务缓冲。",
+          "risk": "收入增速接近下限，需核实再投资能否推动下一阶段增长。"
+        },
+        "en": {
+          "thesis": "Ample net cash and similar sales and profit growth provide financial flexibility.",
+          "risk": "Sales growth is close to the cutoff. Check whether reinvestment can accelerate growth."
+        }
+      },
+      {
+        "ticker": "NFLX",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "earnings_growth",
+        "zh": {
+          "thesis": "自由现金流率超过两成，收入增长也满足要求，有继续研究的价值。",
+          "risk": "利润增长明显快于收入增长，需拆分利润率改善与低基数的贡献。"
+        },
+        "en": {
+          "thesis": "A free cash flow margin above 20% and sufficient sales growth justify further research.",
+          "risk": "Profit growth outpaced sales considerably. Separate margin gains from the effect of a low comparison base."
+        }
+      }
+    ]
+  },
+  {
+    "request_ids": {
+      "en": "0bd4f3cb471cb6a1a80b",
+      "zh": "2576224ae5e875f4293b"
+    },
+    "limitations": {
+      "en": "The screen requires a cash margin of at least 10% and net cash divided by revenue of at least −25%. One annual observation cannot measure recurring cash flows, stock volatility or drawdown risk. No valuation data is available.",
+      "zh": "本次要求自由现金流率至少为 10%，净现金占营收的比例不低于 −25%。单年数据无法反映现金流的持续性、股价波动或回撤风险。本次没有估值数据。"
+    },
+    "picks": [
+      {
+        "ticker": "META",
+        "strength_metric": "net_cash_margin",
+        "risk_metric": "fcf_margin",
+        "en": {
+          "thesis": "Net cash, a high gross margin and broadly matched sales and profit growth support a defensive research case.",
+          "risk": "Free cash flow captures much less of revenue than gross profit. Check whether spending commitments could narrow the cushion."
+        },
+        "zh": {
+          "thesis": "公司持有净现金，毛利率高，营收与利润增速也较接近，符合防守型策略的偏好。",
+          "risk": "自由现金流率明显低于毛利率，需要检查未来的支出承诺会不会削弱现金缓冲。"
+        }
+      },
+      {
+        "ticker": "GOOGL",
+        "strength_metric": "net_cash_margin",
+        "risk_metric": "fcf_margin",
+        "en": {
+          "thesis": "Substantial net cash and closely matched revenue and profit growth reduce reliance on a sharp profit recovery.",
+          "risk": "Its cash margin trails several other finalists. Check capital spending commitments."
+        },
+        "zh": {
+          "thesis": "净现金充足，营收与利润增速接近，增长较少依赖利润大幅反弹。",
+          "risk": "自由现金流率低于部分入选公司，需要核实资本开支计划。"
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "strength_metric": "net_cash_margin",
+        "risk_metric": "earnings_growth",
+        "en": {
+          "thesis": "Net cash and a positive cash margin provide two sources of financial flexibility.",
+          "risk": "Profit outpaced sales. Verify that cost improvements can recur."
+        },
+        "zh": {
+          "thesis": "账上有净现金，经营活动也带来了正自由现金流，两者都为公司提供了财务弹性。",
+          "risk": "利润增速高于营收增速，需要核实成本改善是否可以持续。"
+        }
+      },
+      {
+        "ticker": "NVDA",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "net_cash_margin",
+        "en": {
+          "thesis": "Strong annual cash generation supplies a buffer even if the growth rate cools.",
+          "risk": "The reported net cash cushion is small relative to sales. Check cash flows through a weaker year."
+        },
+        "zh": {
+          "thesis": "年度自由现金流充裕，即使增长放缓也有一定缓冲。",
+          "risk": "净现金相对营收较少，需要评估景气度下降时的现金流表现。"
+        }
+      },
+      {
+        "ticker": "ADBE",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "revenue_growth",
+        "en": {
+          "thesis": "A high cash margin and positive net cash support the ability to fund investment internally.",
+          "risk": "Revenue growth is modest compared with earnings growth. Test whether margins can hold if sales slow further."
+        },
+        "zh": {
+          "thesis": "较高的自由现金流率和正净现金有助于公司依靠自身资金继续投资。",
+          "risk": "营收增速相对利润增速较低。若销售进一步放缓，需要验证利润率能否维持。"
+        }
+      },
+      {
+        "ticker": "AMD",
+        "strength_metric": "net_cash_margin",
+        "risk_metric": "earnings_growth",
+        "en": {
+          "thesis": "The net cash cushion is the largest among these finalists and the business generates positive free cash flow.",
+          "risk": "The rebound in earnings substantially exceeds sales growth. Verify the base before treating profit as stable."
+        },
+        "zh": {
+          "thesis": "净现金占营收的比例在入选公司中最高，同时自由现金流为正。",
+          "risk": "利润增速远高于营收增速，应先核实上年基数，再判断盈利是否稳定。"
+        }
+      },
+      {
+        "ticker": "AAPL",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "net_cash_margin",
+        "en": {
+          "thesis": "A strong cash margin and broadly similar revenue and profit growth support the case for resilience.",
+          "risk": "There is modest net debt. Check near-term maturities against operating cash generation."
+        },
+        "zh": {
+          "thesis": "自由现金流率较高，营收与利润增速大致同步，有利于抵御经营波动。",
+          "risk": "公司仍有少量净负债，需要对照经营现金流检查近期到期的债务。"
+        }
+      },
+      {
+        "ticker": "BKNG",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "net_cash_margin",
+        "en": {
+          "thesis": "A high cash margin offers room to absorb weaker sales.",
+          "risk": "Net debt and missing gross margin data warrant a closer look at fixed commitments."
+        },
+        "zh": {
+          "thesis": "较高的自由现金流率有助于缓冲销售下滑带来的压力。",
+          "risk": "公司存在净负债，且缺少毛利率数据，需要进一步核实固定支出。"
+        }
+      },
+      {
+        "ticker": "INTU",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "net_cash_margin",
+        "en": {
+          "thesis": "A substantial share of revenue reached free cash flow, which helps fund obligations.",
+          "risk": "Net debt relative to sales is larger than for most finalists. Verify debt service and cash seasonality."
+        },
+        "zh": {
+          "thesis": "较大比例的营收转化为自由现金流，有助于公司履行偿付义务。",
+          "risk": "净负债占营收的比例高于多数入选公司，需要检查偿债支出和现金流的季节性。"
+        }
+      },
+      {
+        "ticker": "CRM",
+        "strength_metric": "fcf_margin",
+        "risk_metric": "revenue_growth",
+        "en": {
+          "thesis": "Cash conversion remains strong despite a slower pace of sales growth.",
+          "risk": "Growth is in single digits. Verify that the cash margin holds if revenue growth moderates."
+        },
+        "zh": {
+          "thesis": "尽管营收增长较慢，公司仍有较强的现金转化能力。",
+          "risk": "营收增速为个位数，需要确认增长进一步放缓时自由现金流率能否维持。"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "risk": "conservative",
+  "exclude_sectors": ["Financials"],
+  "minimums": {
+    "fcf_margin": 0.10,
+    "net_cash_margin": -0.25
+  }
+}

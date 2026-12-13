@@ -1,111 +1,147 @@
-美股基本面选股器（教学示例，非投资建议）
+# AI Stock Screener
 
-# Fundamental Stock Screener
+用公开财报做美股初筛，再由 AI 根据投资理念比较**所有合格公司**，给出研究顺序、入选依据和待核实风险。默认策略看重有现金流支撑的增长。可以只选择风险偏好，也可以自定义行业范围、财务门槛、因子权重和投资理念。
 
-A small, public ranking of US large and mid caps built only from free SEC EDGAR filings. It reads annual XBRL facts, scores each company on growth, margins, and the balance sheet, and writes a static page you can open locally or publish with GitHub Pages.
+**直接看示例**　[均衡](docs/index.zh.html) · [防守](docs/defensive.zh.html) · [成长](docs/growth.zh.html) · [English](docs/index.html)
 
-Not investment advice.
+## Try it offline
 
-## What it does
+Python 3.11+ is recommended. The implementation uses the standard library.
 
-- Downloads [SEC company facts](https://data.sec.gov/api/xbrl/companyfacts) for a fixed list of 73 US large and mid caps in `data/universe.json`.
-- Keeps annual 10-K figures: revenue growth, operating-income growth (net income if operating income is missing), gross margin, free-cash-flow margin, and net cash divided by revenue.
-- Turns those figures into percentiles so a margin and a growth rate can sit on one scale. Sectors with at least four names are scored half against their sector and half against the full list.
-- Writes `docs/index.html`, `docs/ranking.json`, and `docs/ranking.csv`.
-- Optionally asks the Grok API for a two- or three-sentence note on each top pick. That step stays off unless `XAI_API_KEY` is set, and the notes never change the rank.
+```bash
+python3 -m screener --demo
+open reports/latest/index.html  # macOS
+```
 
-No API key, paid feed, or price source is required to produce the ranking.
+报告默认使用英文。加上 `--lang zh` 可生成简体中文报告，完整 Demo 也可以在页面顶部直接切换语言。
 
-## Method and scoring
+```bash
+python3 -m screener --demo --lang zh
+open reports/latest/index.html
+```
 
-| Piece | Weight | Definition |
-| --- | ---: | --- |
-| Revenue growth | 25% | Change from the prior fiscal year to the latest |
-| Earnings growth | 25% | Same change in operating income, or net income if that one-year change is missing |
-| Gross margin | 15% | Gross profit divided by revenue. If gross profit is missing, revenue minus cost of revenue |
-| Free cash flow margin | 20% | Cash from operations minus capital expenditures, divided by revenue |
-| Net cash / revenue | 15% | Cash minus long-term debt, divided by revenue |
+Use `--lang en` (default) or `--lang zh` for the report and AI review. The full demo has a language switch that preserves the selected strategy. For a fresh screen, select the language at run time. Ticker symbols, company names and CSV/JSON field names stay unchanged. Use the same language for `--request` and `--review`. Imported prose displays as supplied. If you exported a review request before language support was added, export it again.
 
-Cash is cash and equivalents plus short-term investments. When a company files those as separate tags, they are added. Debt is the current portion of long-term debt plus the noncurrent portion when both are reported for the same year; otherwise it is the single long-term debt tag. If that total stops a year before the noncurrent tag, the newer noncurrent figure is used. If neither tag is filed, the long-term debt and lease-obligations total is used. Other borrowings can be missed. Capital spending is the property-and-equipment line, or the productive-assets line when that is the capex tag the company files. A figure’s year is the year its reporting period ends, so a prior-year column in the latest 10-K is kept, and a later filing replaces an earlier one for that same year. Growth is blank unless the latest year and the year before it are both present. A ratio more than a year older than revenue is dropped. Quarterly rows and periods that are not about a year long are ignored. Claim costs at an insurer are not treated as a gross margin.
+The sample uses a frozen SEC snapshot from 5 December 2026 UTC. The three examples use saved reviews prepared with Codex on the same data. The demo never contacts a provider unless you explicitly use `--ai required`. You can compare the three strategies using the links at the top of the default report.
 
-Each available figure is a percentile from 0 to 100. Ties share an average rank. If the company’s sector has at least four names in this list, the percentile is the average of the within-sector rank and the full-list rank. The score is the weighted sum of the percentiles that exist. Missing figures are dropped and the remaining weights are rescaled. A company needs at least three figures to receive a score. A ratio that is far outside a plausible margin is treated as missing rather than allowed to dominate the rank.
+| Example | Hard screens | Eligible | First three from the saved review |
+| --- | --- | ---: | --- |
+| Balanced | At least three scored factors | 68 | NVDA, META, AMD |
+| [Defensive](profiles/defensive.json) | Exclude financials, FCF margin ≥ 10%, net cash / sales ≥ −25% | 18 | META, GOOGL, MSFT |
+| [Growth](profiles/growth.json) | Sales growth ≥ 15%, FCF margin ≥ 0%, plus a Chinese investment philosophy | 12 | NVDA, AMD, LLY |
 
-A score near 80 means the company sits near the top of **this** list after those weights. It is a rank inside the universe, not a standalone measure of quality.
+The original snapshot covers 73 companies and five annual factors. The three-year, quarterly and valuation fields are absent in this sample. The scores use the available factors only. These examples illustrate how a preference changes the shortlist. Performance has not been tested.
 
-Sectors in the config file are approximate buckets for that peer rank, not an official classification.
+## Run a fresh screen
 
-## How to run
+Set `SEC_USER_AGENT` to an application name and your contact email for [SEC EDGAR](https://www.sec.gov/search-filings/edgar-application-programming-interfaces). Set `XAI_API_KEY` in the environment to enable automatic AI selection. Keep credentials outside this repository.
 
-Python 3.11 or newer. The standard library is enough.
+```bash
+export SEC_USER_AGENT="MyScreener me@example.com"
+python3 -m screener
+python3 -m screener --risk aggressive --top 5 --ai required --lang zh \
+  --philosophy "我能接受短期盈利波动，更看重增长能否由自身现金流支撑。"
+python3 -m screener --profile profiles/defensive.json --output reports/defensive
+```
+
+The live AI path makes one [xAI Responses API](https://docs.x.ai/developers/quickstart) request with a [structured response](https://docs.x.ai/developers/model-capabilities/text/structured-outputs). The default model is `grok-4.7`. Override it with `XAI_MODEL`. Your provider may charge for this call. The request contains financial data for all eligible companies, the strategy settings and the free-text philosophy. Keep personal account details out of the prompt.
+
+| Setting | Behavior |
+| --- | --- |
+| `--ai auto` (default) | A live screen uses the configured key. Without a key it produces a clearly labeled quantitative screen if no free text needs interpreting. |
+| `--ai required` | Require a new model review. Missing credentials, API errors and invalid responses fail the run. |
+| `--ai off` or `--no-summary` | Quantitative selection only. Free-text philosophies require an AI review. |
+| `--demo` | Use local facts. The three bundled profiles can replay their saved reviews for up to 10 picks. Other profiles follow the keyless rules unless you explicitly request a new review. |
+| `--request FILE` / `--review FILE` | Export a review request or import a matching response without calling xAI. |
+
+A failed model call never falls back to a list labeled as AI. A valid review may leave slots empty if the evidence does not support the mandate. If no stocks pass the hard filters, the report lists the exclusions and skips the model.
+
+### Use Codex or ChatGPT without an API key
+
+You can ask an agent in this repository to handle the full workflow. For example:
+
+> 使用 profiles/growth.json 选股。用 --request 导出候选，按请求中的投资理念和财务数据独立评审全部合格公司，按 response_schema 保存 JSON，再用 --review 导入并生成报告。不要调用外部模型 API。
+
+To run each step manually, export the request, give the file to a model, and save only its JSON response as `reports/review.json`.
+
+```bash
+python3 -m screener --demo --profile profiles/growth.json --request reports/request.json
+# Ask the model to follow instructions in request.json and return only the specified JSON.
+python3 -m screener --demo --profile profiles/growth.json --review reports/review.json
+```
+
+Omit `--demo` from both commands to use SEC downloads. Keep data and profile options unchanged. A matching request ID prevents accidental reuse after a change to the inputs. The ID checks consistency. It cannot authenticate the reviewer. Imported and live results undergo the same checks for eligible tickers, duplicates, count, explanations and cited metric availability. These checks cannot verify every claim in prose.
+
+## Customize your investment approach
+
+Copy a profile to `profiles/local.json`, which is ignored by Git. All fields are optional. Use decimal ratios, so `0.15` means 15%. Reserve hard requirements for structured filters. Free text guides comparative judgment and can express preferences in Chinese or English.
+
+```json
+{
+  "risk": "balanced",
+  "philosophy": "优先选择高毛利、现金流充足的长期复利企业。区分收入驱动的增长和低基数带来的利润反弹。",
+  "include_sectors": ["Technology", "Healthcare", "Communication"],
+  "exclude_tickers": ["EXAMPLE"],
+  "minimums": {"fcf_margin": 0.1, "net_cash_margin": -0.3},
+  "maximums": {"revenue_growth": 1.5}
+}
+```
+
+- `--risk` and `--philosophy` override their corresponding JSON fields. Risk sets a factor mix and review guidance about business risk. It does not estimate stock volatility or maximum drawdown.
+- `include_sectors`, `exclude_sectors` and `exclude_tickers` narrow eligibility. Use sector names from your universe. A missing value fails a required minimum or maximum. Thresholds include equality.
+- Optional `weights` **replaces** the preset mix. Supply at least three positive weights using the keys below, for example `{"revenue_growth": 3, "fcf_margin": 5, "net_cash_margin": 2}`. Weights are normalized. Omitted factors do not contribute to the quantitative score but can still inform review and filters.
+- `--universe my-list.json` accepts a list of ticker and sector objects in the format of [data/universe.json](data/universe.json). `--tickers AAPL,MSFT,NVDA` restricts that list before ranking and changes the comparison set. Profile exclusions apply **after** quantitative ranking so that peer scores remain comparable.
+- `--top N` caps the shortlist, with a default of 10. `--cache PATH` changes the 24-hour cache location. `--refresh` bypasses cached SEC responses.
+
+## How the screen works
+
+The default method looks for companies whose sales growth translates into cash, checks for weak years, and considers funding risk. Higher values rank better for every factor. The following percentages are research assumptions and have not been optimized or backtested.
+
+| Factor | Conservative | Balanced | Aggressive | Definition |
+| --- | ---: | ---: | ---: | --- |
+| `revenue_growth` | 5 | 15 | 20 | Latest annual sales growth |
+| `earnings_growth` | 5 | 10 | 20 | Operating income growth, with net income as a fallback |
+| `gross_margin` | 10 | 10 | 10 | Gross profit / sales, with cost of revenue as a fallback |
+| `fcf_margin` | 25 | 20 | 10 | Operating cash flow less capital spending, divided by sales |
+| `net_cash_margin` | 20 | 10 | 5 | Cash and short-term investments less tagged long-term debt, divided by sales |
+| `revenue_cagr_3y` | 5 | 10 | 10 | Annualized revenue growth over three years, requiring positive endpoints |
+| `fcf_floor_3y` | 15 | 10 | 5 | Lowest FCF margin over three consecutive years |
+| `quarterly_revenue_growth` | 5 | 5 | 10 | Most recent standalone 10-Q quarter after the annual period, versus a comparable prior-year quarter |
+| `fcf_yield` | 10 | 10 | 10 | Latest annual free cash flow / user-supplied market capitalization |
+
+The program reads US GAAP facts in USD. Annual observations use 10-K and 10-K/A filings. The period end identifies the financial year for comparisons, and the revenue filing supplies the displayed fiscal label. Restatements take precedence within each tag. Live annual margins and profit growth must align with the latest revenue year. Growth uses the absolute prior value as the denominator, so a recovery from losses can look unusually strong.
+
+Each factor is a percentile of available observations. Ties share their average position. For sectors with at least four readable companies, the sector and universe percentiles count equally. A score needs at least three available weighted factors. Missing factors drop out and the remaining weights scale to 100% for that company.
+
+The model compares **all eligible companies**, including those below the top quantitative scores. It chooses the research order, gives the case for each company, and specifies a risk or follow-up question. The report shows the exact financial figures beside the model's reasoning and highlights additions to and omissions from the quantitative shortlist.
+
+### Include valuation
+
+Pass `--market-caps caps.csv` with one date and positive USD equity market caps. The following row is illustrative.
+
+```csv
+ticker,market_cap_usd,as_of
+EXAMPLE,10000000000,2026-12-01
+```
+
+The report shows the input date. Use current, comparable values across the universe. No price feed is bundled. Without a matching cap and verified annual FCF, yield is unavailable. Make yield a required minimum if every pick must have valuation data. This is a single valuation metric and does not replace a forward model.
+
+## Reports and tests
+
+Reports default to `reports/latest/` to keep personal runs out of the public demo. `index.html` opens locally. `ranking.json` includes the strategy, review mode, ordered `picks`, `quant_picks`, financial observations, percentiles and effective weights. The full `stocks` array and `ranking.csv` remain in quantitative `rank` order. Sort by `pick_rank` to see the shortlist. The reports omit the raw philosophy, but filters and model commentary can reveal preferences. Review before sharing. Exported requests contain the raw text.
 
 ```bash
 python3 -m unittest discover
-python3 -m screener
+python3 -m screener --demo --output docs
 ```
 
-If the `python` command on your machine is Python 3.11 or newer, you can use that name instead of `python3`.
-
-The first run downloads one company-facts file per ticker and caches it in `cache/`. Expect a few minutes. Later runs reuse the cache. Open `docs/index.html` when it finishes.
-
-Set a proper SEC user agent before a real run. The SEC asks for an application name and a contact email:
-
-```bash
-SEC_USER_AGENT="Your Name you@email.com" python3 -m screener
-```
-
-The script waits between requests so it stays under the SEC’s published rate guidance.
-
-Optional written notes for the top 10, using the xAI chat-completions API (`grok-3` by default):
-
-```bash
-XAI_API_KEY=your_key python3 -m screener
-```
-
-Override the model with `XAI_MODEL` if you want a different one. `--no-summary` skips the call even when the key is present. `--tickers AAPL,MSFT` scores a subset. `--refresh` ignores the cache.
-
-To publish the page, enable GitHub Pages on the `docs/` folder of the main branch. The page is one HTML file with no backend.
-
-## Sample output
-
-Generated page: [docs/index.html](docs/index.html). Machine-readable copies: [docs/ranking.json](docs/ranking.json) and [docs/ranking.csv](docs/ranking.csv).
-
-Top 10 from the committed run (5 December 2026). A dash means that figure was missing, so its weight was rescaled across the figures that exist.
-
-| Rank | Ticker | Company | Sector | Score | Rev growth | Earn growth | Gross margin | FCF margin | Net cash | FY |
-|------|--------|---------|--------|------:|-----------:|------------:|-------------:|-----------:|---------:|---:|
-| 1 | NVDA | Nvidia Corp | Technology | 88.0 | +65.5% | +60.1% | 71.1% | 44.8% | 1.0% | 2026 |
-| 2 | META | Meta Platforms, Inc. | Communication | 84.4 | +22.2% | +20.0% | 82.0% | 22.9% | 11.4% | 2025 |
-| 3 | NOW | Servicenow, Inc. | Technology | 81.5 | +20.9% | +33.7% | 77.5% | 34.5% | — | 2025 |
-| 4 | BKNG | Booking Holdings Inc. | Consumer Discretionary | 80.3 | +13.4% | +16.8% | — | 33.8% | -5.7% | 2025 |
-| 5 | AVGO | Broadcom Inc. | Technology | 76.0 | +23.9% | +89.3% | 67.8% | 42.1% | -71.7% | 2025 |
-| 6 | AMD | Advanced Micro Devices Inc | Technology | 76.0 | +34.3% | +94.4% | 49.5% | 19.4% | 21.2% | 2025 |
-| 7 | ADBE | Adobe Inc. | Technology | 74.9 | +10.5% | +29.1% | 89.3% | 41.4% | 1.6% | 2025 |
-| 8 | LLY | Eli Lilly and Company | Healthcare | 74.6 | +44.7% | +94.9% | 83.0% | 13.8% | -51.6% | 2025 |
-| 9 | GE | General Electric Company | Industrials | 72.5 | +18.5% | +10.8% | — | 15.8% | — | 2025 |
-| 10 | MSFT | Microsoft Corp | Technology | 72.4 | +17.8% | +20.8% | 67.9% | 20.2% | 11.0% | 2026 |
-
-Regenerate the files with `python3 -m screener` after new 10-Ks are filed. The committed page is a snapshot.
+The second command rebuilds the static examples for GitHub Pages. No backend or browser API key is needed.
 
 ## Limitations
 
-- The universe is a fixed list of 73 names, not the whole US market.
-- Scores use the latest annual report, so they lag the calendar and ignore quarters.
-- XBRL tags differ by company. Several large banks report revenue and earnings growth but not a gross margin or a free-cash-flow margin in the tags this screen uses, so they stay in the list and are left unscored. A financial company that does clear the three-figure bar is best read against other financials.
-- Debt is long-term debt as tagged. It is not a full credit analysis.
-- This version has no price feed, so it has no valuation multiple and no technical score. The rank is fundamentals only.
-- Percentiles describe this small list. A leader here can be ordinary in a larger universe.
-- Implausible ratios are dropped. A real but extreme figure can be dropped with them.
-- Optional Grok notes are commentary on the extracted figures. They are not a separate valuation.
+The included universe is a hand-picked sample. Companies use different filing tags, fiscal calendars and definitions of debt. Banks often lack comparable cash-flow and gross-margin fields. Extreme margins are discarded. One year of profit growth can reflect a loss recovery. Quarterly data is an additional signal with gaps around year-end. This version has no trailing-twelve-month reconstruction, price history, consensus forecasts, news feed, backtest or automatic schedule. A full universe must fit in a single model request. Scores and AI judgments are intended for research only. This project does not provide investment advice.
 
-## Planned v2
-
-v2 is a backtest. The plan is to freeze historical scores and compare them with subsequent returns, so the ranking can be judged by evidence rather than by how reasonable it looks.
-
-## Disclaimer
-
-Not investment advice. This project is an educational example of reading public filings. A high score is not a recommendation to buy, and a low score is not a recommendation to sell. Do your own research.
-
-MIT license. SEC data is used under the SEC’s fair-access policy: identify your client with `SEC_USER_AGENT` and keep the request rate modest.
+MIT license.
 
 ## Author
 
